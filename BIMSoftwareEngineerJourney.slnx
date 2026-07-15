@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BIM.API/BIM.API.csproj" />
+    <Project Path="src/BIM.Calculations/BIM.Calculations.csproj" />
+    <Project Path="src/BIM.Console/BIM.Console.csproj" />
+    <Project Path="src/BIM.Core/BIM.Core.csproj" />
+  </Folder>
+</Solution>

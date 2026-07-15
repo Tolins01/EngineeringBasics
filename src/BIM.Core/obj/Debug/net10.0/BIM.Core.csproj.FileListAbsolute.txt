@@ -1,0 +1,11 @@
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\bin\Debug\net10.0\BIM.Core.deps.json
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\bin\Debug\net10.0\BIM.Core.dll
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\bin\Debug\net10.0\BIM.Core.pdb
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\BIM.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\BIM.Core.AssemblyInfoInputs.cache
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\BIM.Core.AssemblyInfo.cs
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\BIM.Core.csproj.CoreCompileInputs.cache
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\BIM.Core.dll
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\refint\BIM.Core.dll
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\BIM.Core.pdb
+C:\Users\tolin\OneDrive\Desktop\Techground\BIM-Software-Engineer-Journey\src\BIM.Core\obj\Debug\net10.0\ref\BIM.Core.dll
