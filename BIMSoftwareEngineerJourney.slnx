@@ -5,4 +5,10 @@
     <Project Path="src/BIM.Console/BIM.Console.csproj" />
     <Project Path="src/BIM.Core/BIM.Core.csproj" />
   </Folder>
+  <Folder Name="/week-1/" />
+  <Folder Name="/week-1/EngineeringBasics/">
+    <Project Path="week-1/EngineeringBasics/EncapsulationDemo/EncapsulationDemo.csproj" />
+    <Project Path="week-1/EngineeringBasics/InheritanceDemo/InheritanceDemo.csproj" />
+    <Project Path="week-1/EngineeringBasics/MethodDemo/MethodDemo.csproj" />
+  </Folder>
 </Solution>
